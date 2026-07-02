@@ -25,9 +25,9 @@ Fusing technical mastery with visionary thinking to craft tomorrow's digital lan
 <div align="center">
 
 ![Status](https://img.shields.io/badge/status-online-00FF41?style=for-the-badge&labelColor=0D1117)
-![Location](https://img.shields.io/badge/location-Bengaluru%2C_India-00FF41?style=for-the-badge&labelColor=0D1117)
+![Location](https://img.shields.io/badge/location-Raipur%2C_India-00FF41?style=for-the-badge&labelColor=0D1117)
 ![Batch](https://img.shields.io/badge/graduating-2027-00FF41?style=for-the-badge&labelColor=0D1117)
-![Focus](https://img.shields.io/badge/focus-defense_cybersecurity-00FF41?style=for-the-badge&labelColor=0D1117)
+![Focus](https://img.shields.io/badge/focus-software-development-00FF41?style=for-the-badge&labelColor=0D1117)
 
 </div>
 
