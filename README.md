@@ -8,185 +8,187 @@
 
 <img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" width="100%"/>
 
+<br>
+
+<!-- ============ INTRO ============ -->
+
+<table align="center">
+<tr>
+<td width="100%">
+
+### 👋 Hey, I'm Sejal Gupta
+
+**Data Science Engineer · Cybersecurity · Full-Stack Developer**
+
+Fusing technical mastery with visionary thinking to craft tomorrow's digital landscape. I work at the intersection of secure systems and scalable software — from packet-level network analysis to production-grade full-stack applications.
+
 <div align="center">
 
-![Static Badge](https://img.shields.io/badge/STATUS-ONLINE-00FF41?style=for-the-badge&labelColor=0D1117&color=0D1117)
-![Static Badge](https://img.shields.io/badge/LOCATION-Bengaluru%2C_IN-00FF41?style=for-the-badge&labelColor=0D1117&color=0D1117)
-![Static Badge](https://img.shields.io/badge/UPTIME-B.Tech_2027-00FF41?style=for-the-badge&labelColor=0D1117&color=0D1117)
-
-[![Profile Views](https://komarev.com/ghpvc/?username=YOUR-USERNAME&label=Profile%20Views&color=00FF41&style=for-the-badge)](https://github.com/YOUR-USERNAME)
+![Status](https://img.shields.io/badge/status-online-00FF41?style=for-the-badge&labelColor=0D1117)
+![Location](https://img.shields.io/badge/location-Bengaluru%2C_India-00FF41?style=for-the-badge&labelColor=0D1117)
+![Batch](https://img.shields.io/badge/graduating-2027-00FF41?style=for-the-badge&labelColor=0D1117)
+![Focus](https://img.shields.io/badge/focus-defense_cybersecurity-00FF41?style=for-the-badge&labelColor=0D1117)
 
 </div>
 
-<br>
-
-```bash
-root@sejal:~$ cat about.txt
-```
-
-```
-> B.Tech CSE (Data Science) @ Amity University Chhattisgarh | CGPA: 9.2
-> Software Intern @ Bharat Electronics Limited — defense cyber systems
-> SIH 2025 Nationals Finalist — Delhi NCR
-> Currently exploiting the gap between networking theory and production systems
-```
+</td>
+</tr>
+</table>
 
 <br>
 
-```bash
-root@sejal:~$ cat experience.log
-```
-
-```
-[10/06/2026 - PRESENT]  BHARAT ELECTRONICS LIMITED :: Bengaluru
-  > Team of 5 // Defense cyber mechanism
-  > Sharding architectures + data validation pipelines @ high-txn volume
-  > Strict data privacy enforcement
-
-[04/08/2025 - 04/10/2025]  NETCAMP SOLUTIONS :: Kolkata
-  > TCP/IP fundamentals — DHCP, DNS, IP addressing, routing/switching
-  > Android apps w/ real-time Firebase auth + data sync
-
-[05/05/2025 - 05/08/2025]  VIZORA ENTERPRISES :: Noida
-  > 3D web app w/ Three.js — real-time visualization engine
-  > Large-scale data processing — Python + Pandas, distributed systems
-```
+- 🔭 Currently a **Software Intern @ Bharat Electronics Limited**, working on defense cyber mechanisms
+- 🎓 **B.Tech CSE (Data Science)** @ Amity University Chhattisgarh — **9.2 CGPA**
+- 🏆 **SIH 2025 Nationals Finalist** — built real-time Aadhaar-DBT verification, an intelligent outreach engine, and a compliance analytics dashboard
+- 🌐 Comfortable across the stack: **networking & packet analysis → backend APIs → full-stack web apps**
+- 📫 Reach me at **guptasejalpvt@gmail.com**
 
 <br>
 
-```bash
-root@sejal:~$ ls -la skills/
-```
+# 💻 Tech Stack:
+![C](https://img.shields.io/badge/c-%2300599C.svg?style=plastic&logo=c&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=plastic&logo=c%2B%2B&logoColor=white) ![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=plastic&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=plastic&logo=html5&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=plastic&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=plastic&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=plastic&logo=python&logoColor=ffdd54) ![Bash Script](https://img.shields.io/badge/bash_script-%23121011.svg?style=plastic&logo=gnu-bash&logoColor=white) ![Windows Terminal](https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=plastic&logo=windows-terminal&logoColor=white) ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=plastic&logo=wireshark&logoColor=white) ![Linux](https://img.shields.io/badge/linux-FCC624?style=plastic&logo=linux&logoColor=black) ![Firebase](https://img.shields.io/badge/firebase-%23039BE5.svg?style=plastic&logo=firebase) ![Render](https://img.shields.io/badge/Render-%46E3B7.svg?style=plastic&logo=render&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=plastic&logo=node.js&logoColor=white) ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=plastic&logo=express&logoColor=%2361DAFB) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=plastic&logo=mongodb&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=plastic&logo=postgresql&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=plastic&logo=pandas&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=plastic&logo=githubactions&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=plastic&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=plastic&logo=github&logoColor=white) ![Postman](https://img.shields.io/badge/postman-FF6C37?style=plastic&logo=postman&logoColor=white)
+
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=thesejalgupta&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=thesejalgupta&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=thesejalgupta&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+
+## 🏆 GitHub Trophies
+![](https://github-profile-trophy.vercel.app/?username=thesejalgupta&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+
+### ✍️ Random Dev Quote
+![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=merko)
+
+<br>
+
+<!-- ============ EXPERIENCE ============ -->
+
+## 🛰️ Experience
+
+**Bharat Electronics Limited** — *Bengaluru, Karnataka*
+`Software Internship` · 10/06/2026 – Present
+- Team of 5 working on a defense cyber mechanism
+- Implemented sharding architectures and data validation workflows for high-transaction volume while maintaining strict data privacy
+
+**Netcamp Solutions Private Limited** — *Kolkata, West Bengal*
+`Web & Android Development, Networking` · 04/08/2025 – 04/10/2025
+- Implemented TCP/IP networking fundamentals — DHCP, DNS, IP addressing, routing/switching
+- Built Android apps with real-time Firebase integration for auth and data storage
+
+**Vizora Enterprises** — *Noida, Uttar Pradesh*
+`Web Developer` · 05/05/2025 – 05/08/2025
+- Built a 3D home-designing web app using Three.js for real-time visualization
+- Processed large datasets with Python and Pandas, applying distributed systems principles
+
+<br>
+
+## 🧩 Featured Projects
 
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" title="Python" alt="Python" width="45" height="45"/>&nbsp;
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" title="Java" alt="Java" width="45" height="45"/>&nbsp;
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" title="C++" alt="C++" width="45" height="45"/>&nbsp;
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" title="JavaScript" alt="JavaScript" width="45" height="45"/>&nbsp;
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" title="HTML5" alt="HTML5" width="45" height="45"/>&nbsp;
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" title="CSS3" alt="CSS3" width="45" height="45"/>&nbsp;
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" title="Node.js" alt="Node.js" width="45" height="45"/>&nbsp;
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" title="Express" alt="Express" width="45" height="45"/>&nbsp;
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" title="MongoDB" alt="MongoDB" width="45" height="45"/>&nbsp;
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" title="PostgreSQL" alt="PostgreSQL" width="45" height="45"/>&nbsp;
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/firebase/firebase-plain.svg" title="Firebase" alt="Firebase" width="45" height="45"/>&nbsp;
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" title="Linux" alt="Linux" width="45" height="45"/>&nbsp;
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/wireshark/wireshark-original.svg" title="Wireshark" alt="Wireshark" width="45" height="45"/>&nbsp;
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" title="Git" alt="Git" width="45" height="45"/>&nbsp;
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/vscode/vscode-original.svg" title="VS Code" alt="VS Code" width="45" height="45"/>&nbsp;
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postman/postman-original.svg" title="Postman" alt="Postman" width="45" height="45"/>
-
-</div>
-
-<br>
-
-```bash
-root@sejal:~$ ./run_projects.sh
-```
-
-```
-[1] network-traffic-analyzer
-    → Python + Wireshark packet sniffer; TCP/IP traffic monitoring
-    → Routing/switching logic for perf + security analysis
-
-[2] mail-server-secure-comm
-    → Linux mail server; SMTP/IMAP protocol support
-    → DNS-based domain routing + auth
-
-[3] learning-management-system
-    → Full-stack MERN-style LMS (Node.js, Express, MongoDB)
-    → RESTful APIs — auth, course mgmt, progress tracking
-```
-
-<div align="center">
-
-<a href="https://github.com/YOUR-USERNAME/network-traffic-analyzer">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR-USERNAME&repo=network-traffic-analyzer&theme=dark&hide_border=true&bg_color=0D1117&title_color=00FF41&text_color=00FF41&icon_color=00FF41" />
+<a href="https://github.com/thesejalgupta/network-traffic-analyzer">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=thesejalgupta&repo=network-traffic-analyzer&theme=dark&hide_border=true" />
 </a>
-<a href="https://github.com/YOUR-USERNAME/mail-server-secure-comm">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR-USERNAME&repo=mail-server-secure-comm&theme=dark&hide_border=true&bg_color=0D1117&title_color=00FF41&text_color=00FF41&icon_color=00FF41" />
+<a href="https://github.com/thesejalgupta/mail-server-secure-comm">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=thesejalgupta&repo=mail-server-secure-comm&theme=dark&hide_border=true" />
 </a>
-<a href="https://github.com/YOUR-USERNAME/learning-management-system">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=YOUR-USERNAME&repo=learning-management-system&theme=dark&hide_border=true&bg_color=0D1117&title_color=00FF41&text_color=00FF41&icon_color=00FF41" />
+<a href="https://github.com/thesejalgupta/learning-management-system">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=thesejalgupta&repo=learning-management-system&theme=dark&hide_border=true" />
 </a>
 
 </div>
 
-<br>
+| Project | Highlights |
+|---|---|
+| 🔍 **Network Traffic Analyzer & Packet Sniffer** | Python + Wireshark tool monitoring TCP/IP traffic; routing/switching logic for performance & security analysis |
+| ✉️ **Mail Server with Secure Communication** | Linux-deployed mail server with SMTP/IMAP support, DNS-based domain routing and authentication |
+| 📚 **Learning Management System** | Full-stack app (Node.js, Express, MongoDB) with RESTful APIs for auth, courses & progress tracking |
 
-```bash
-root@sejal:~$ curl -s api.github.com/stats/sejal
-```
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR-USERNAME&show_icons=true&hide_border=true&bg_color=0D1117&title_color=00FF41&text_color=00FF41&icon_color=00FF41&border_color=00FF41" width="49%"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-USERNAME&layout=compact&hide_border=true&bg_color=0D1117&title_color=00FF41&text_color=00FF41&border_color=00FF41" width="35%"/>
-
-<img src="https://streak-stats.demolab.com?user=YOUR-USERNAME&hide_border=true&background=0D1117&stroke=00FF41&ring=00FF41&fire=00FF41&currStreakLabel=00FF41&sideLabels=00FF41&dates=00FF41&currStreakNum=00FF41&sideNums=00FF41" width="70%"/>
-
-<img src="https://github-profile-trophy.vercel.app/?username=YOUR-USERNAME&theme=algolia&no-frame=true&row=1&column=6&bg=0D1117" width="90%"/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=YOUR-USERNAME&theme=react-dark&bg_color=0D1117&color=00FF41&line=00FF41&point=FFFFFF&hide_border=true" width="90%"/>
-
-</div>
+*(Pin cards above only render once repos named `network-traffic-analyzer`, `mail-server-secure-comm`, and `learning-management-system` exist on your GitHub — rename your real repos to match, or edit the `repo=` value in each link to whatever you actually named them.)*
 
 <br>
 
-```bash
-root@sejal:~$ cat achievements.txt
-```
+## 🏅 Achievements
 
-```
-[✓] SIH 2025 — Nationals Finalist (Delhi NCR)
-      > Aadhaar-DBT Real-Time Status Verification Module
-      > Intelligent Awareness Engine — multichannel outreach
-      > Institution-Level Analytics & Compliance Dashboard
-[✓] 9.2 CGPA — B.Tech CSE (Data Science)
-[✓] 93.8% — CBSE XII  |  98% — ICSE X
-```
+- 🥇 **Smart India Hackathon 2025 — Nationals Finalist** (Delhi NCR)
+  - Automated Real-Time Aadhaar–DBT Status Verification Module
+  - Intelligent Awareness Engine (IAE) — personalized, multichannel outreach
+  - Institution-Level Analytics and Compliance Dashboard
+- 🎓 **9.2 CGPA** — B.Tech CSE (Data Science)
+- 📜 **93.8%** — CBSE Higher Secondary · **98%** — ICSE Secondary
 
 <br>
 
-```bash
-root@sejal:~$ ./contribution_snake.sh --status
-```
+<!-- ============ GAME / FUN ============ -->
+
+## 🎮 Contribution Snake
 
 <div align="center">
 
 <!--
-  ⚠️ SNAKE GAME — needs a one-time setup before this image will load (see instructions below).
-  Once set up, this line will show a snake eating your real contribution graph:
-
-  <img src="https://raw.githubusercontent.com/YOUR-USERNAME/YOUR-USERNAME/output/github-contribution-grid-snake-dark.svg" width="100%"/>
+  Once you've set up the snake action (see below), replace the line under this
+  comment with:
+  <img src="https://raw.githubusercontent.com/thesejalgupta/thesejalgupta/output/github-contribution-grid-snake-dark.svg" width="100%"/>
 -->
 
 <img src="https://raw.githubusercontent.com/czl9707/gh-space-shooter/main/example.gif" width="100%"/>
 
 </div>
 
-<br>
+**To make the snake eat your real contribution graph:**
+1. Create a file at `.github/workflows/snake.yml` in this repo with:
 
-```bash
-root@sejal:~$ cat contact.txt
+```yaml
+name: generate contribution snake
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+jobs:
+  generate:
+    permissions:
+      contents: write
+    runs-on: ubuntu-latest
+    steps:
+      - uses: Platane/snk@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-contribution-grid-snake.svg
+            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
+      - uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 ```
 
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-00FF41?style=for-the-badge&logo=linkedin&logoColor=0D1117&labelColor=0D1117)](https://linkedin.com/in/YOUR-LINKEDIN)
-[![GitHub](https://img.shields.io/badge/GITHUB-00FF41?style=for-the-badge&logo=github&logoColor=0D1117&labelColor=0D1117)](https://github.com/YOUR-USERNAME)
-[![LeetCode](https://img.shields.io/badge/LEETCODE-00FF41?style=for-the-badge&logo=leetcode&logoColor=0D1117&labelColor=0D1117)](https://leetcode.com/YOUR-LEETCODE)
-[![Email](https://img.shields.io/badge/EMAIL-00FF41?style=for-the-badge&logo=gmail&logoColor=0D1117&labelColor=0D1117)](mailto:guptasejalpvt@gmail.com)
-
-</div>
+2. Go to the **Actions** tab of this repo → run the workflow once manually
+3. Swap the placeholder image line above for the real one (commented in the HTML above)
 
 <br>
 
+<!-- ============ CONTACT ============ -->
+
+## 🌐 Connect with Me
+
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=14&duration=2000&pause=1000&color=00FF41&background=0D1117&center=true&vCenter=true&width=500&height=30&lines=root%40sejal%3A~%24+_" alt="cursor" />
-
-<img src="https://user-images.githubusercontent.com/74038190/212744287-14f66c13-5458-40dc-9244-8ff533fc8f4a.gif" width="100%"/>
+[![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/thesejalgupta)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR-LINKEDIN-HANDLE)
+[![LeetCode](https://img.shields.io/badge/LEETCODE-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/YOUR-LEETCODE-HANDLE)
+[![Email](https://img.shields.io/badge/EMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:guptasejalpvt@gmail.com)
 
 </div>
+
+---
+[![](https://komarev.com/ghpvc/?username=thesejalgupta&icon=0&color=0)](https://visitcount.itsvg.in)
+
+<div align="center">
+<img src="https://user-images.githubusercontent.com/74038190/212744287-14f66c13-5458-40dc-9244-8ff533fc8f4a.gif" width="100%"/>
+</div>
+
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
